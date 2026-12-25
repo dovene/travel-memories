@@ -6,8 +6,8 @@ window.TM.locales.en = {
   "nav.skip": "Skip to content",
   "nav.language": "Language",
 
-  "hero.eyebrow": "A personal travel journal",
-  "hero.eyebrowBy": "A personal travel journal by {name}",
+  "hero.eyebrow": "My personal travel journal",
+  "hero.eyebrowBy": "My personal travel journal, by {name}",
   "hero.title": "Places, moments <em>&amp; memories.</em>",
   "hero.cta": "Explore my destinations",
   "hero.stat.places": "Destinations",
