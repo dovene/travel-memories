@@ -1,6 +1,6 @@
 /*
  * Admin › Profile: the author's name, shown on the home page as
- * "A personal travel journal by <name>".
+ * "My personal travel journal, by <name>".
  */
 (function () {
   "use strict";
@@ -20,7 +20,7 @@
 
   function refresh() {
     var name = clean($("display-name").value);
-    $("name-preview").textContent = name ? "A personal travel journal by " + name : "A personal travel journal";
+    $("name-preview").textContent = name ? "My personal travel journal, by " + name : "My personal travel journal";
     $("profile-save").disabled = !name || name === saved;
     $("f-name").classList.remove("has-error");
   }
